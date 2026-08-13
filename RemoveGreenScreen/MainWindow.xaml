@@ -1,0 +1,19 @@
+﻿<Window x:Class="RemoveGreenScreen.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:RemoveGreenScreen"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="150" Width="350"
+        ResizeMode="NoResize">
+    <Grid AllowDrop="True"
+          PreviewDragOver="Grid_PreviewDragOver"
+          Drop="Grid_Drop"
+          Background="#bfbfbf">
+        <TextBlock Text="将图片拖动到此处去掉绿幕"
+                   HorizontalAlignment="Center"
+                   VerticalAlignment="Center"
+                   Focusable="False"/>
+    </Grid>
+</Window>
